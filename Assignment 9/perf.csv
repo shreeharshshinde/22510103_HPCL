@@ -1,0 +1,5 @@
+problem,threads,time,seq_time,wasted_percent
+nqueens_14,1,11.033898,11.033898,
+nqueens_14,4,3.046827,11.033898,
+spec_branch,1,0.096807,0.096807,0.00
+spec_branch,4,0.186927,0.096807,71.78
